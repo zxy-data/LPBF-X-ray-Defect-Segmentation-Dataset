@@ -13,5 +13,6 @@ If you use this dataset in your research, please cite it as follows:
   title={LPBF X-ray Defect Segmentation Dataset},
   author={Xiangyan Zhang},
   year={2026},
-  howpublished={https://github.com/zxy-data/LPBF-X-ray-Defect-Segmentation-Dataset},
+  howpublished={\url{https://github.com/zxy-data/LPBF-X-ray-Defect-Segmentation-Dataset}},
+  note={Licensed under CC BY 4.0}
 }
